@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: chicago-restaurant-inspections
+    name: richi
     runtime: docker
     plan: free
     # Closest Render region to Socrata's us-east-1 hosting.
