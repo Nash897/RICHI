@@ -26,11 +26,6 @@ project, rebuilt for Chicago's dataset.
   the selected address and reports how many matches sit at other addresses.
 - Summary cards for inspections, restaurants, failures, and dataset freshness.
 
-## Screenshot
-
-![Chicago Restaurant Inspections](docs/screenshot.png)
-
-<!-- Replace docs/screenshot.png with a current capture of the running app. -->
 
 ## Architecture
 
