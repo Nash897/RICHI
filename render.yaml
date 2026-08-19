@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: chicago-restaurant-inspections
+    runtime: docker
+    plan: free
+    # Closest Render region to Socrata's us-east-1 hosting.
+    region: ohio
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      # Data is republished roughly daily.
+      - key: CACHE_TTL_SECONDS
+        value: "3600"
+      - key: CHICAGO_API_TIMEOUT
+        value: "15"
+      - key: LOG_LEVEL
+        value: INFO
+      # Optional -- leave unset unless you have a real token. An invalid
+      # value gets every request rejected with 403.
+      - key: SOCRATA_APP_TOKEN
+        sync: false
